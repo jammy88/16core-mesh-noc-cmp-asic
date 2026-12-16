@@ -2,7 +2,7 @@
 
 A 16-core chip multiprocessor (CMP) built from scratch in Verilog and taken through the full ASIC flow in a 45 nm technology: synthesis, static timing analysis, logic equivalence checking, place and route, clock tree synthesis and DRC. Each core is a 4-stage pipelined 64-bit SIMD processor, and the 16 cores talk to each other through a 4x4 mesh network-on-chip.
 
-Course project for EE577B (VLSI System Design) at USC, Fall 2026, by Tsung-Yu Wang.
+Designed and implemented by Tsung-Yu Wang.
 
 <p align="center">
   <img src="docs/images/layout_final_routed.png" width="440" alt="Final routed layout of the 16-core CMP">
@@ -61,7 +61,7 @@ Memory mapped: a load or store with address bits [16:17] = 11 goes to one of fou
 
 | Level | What was checked |
 |---|---|
-| RTL simulation | Course CMP test: every node sends three packets and receives three; all 2048 data-memory locations match the expected dumps |
+| RTL simulation | CMP test: every node sends three packets and receives three; all 2048 data-memory locations match the expected dumps |
 | Unit tests | `tb/unit`: SFU against a golden model (directed edge cases and random operands for every function and width), and CPU stall behaviour around SFU instructions cycle by cycle |
 | System tests | `tests/`: three 16-node programs (SFU with NIC traffic, forwarding and hazards around SFU operations, program ending right after an SFU instruction). Expected dumps come from an independent Python ISA reference model (`tests/cardinal_tool.py`) |
 | Post-synthesis simulation | Same tests on the netlist with SDF back-annotation (100% of path delays and timing checks annotated); all pass |
@@ -92,7 +92,7 @@ results/   Synthesis, STA, LEC and place-and-route reports
 docs/      Figures
 ```
 
-The memory models, the top-level testbench, the makefile and the EDA scripts are course material and are not included, so this repository is for reading rather than for re-running the flow. The synthesis and place-and-route runs need Synopsys, Cadence and DesignWare tools.
+The memory models, the top-level testbench, the makefile and the EDA scripts are not part of this repository, so it is for reading rather than for re-running the flow. The synthesis and place-and-route runs need Synopsys, Cadence and DesignWare tools.
 
 ## Tools
 
