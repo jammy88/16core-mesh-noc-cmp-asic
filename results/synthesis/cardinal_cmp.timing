@@ -1,0 +1,1379 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'cardinal_cmp' contains 2 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 10
+Design : cardinal_cmp
+Version: Y-2026.03
+Date   : Sun Nov 22 18:33:45 2026
+****************************************
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: typical   Library: gscl45nm
+Wire Load Model Mode: top
+
+  Startpoint: cpu0/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu0/u_sfu/u_div_64/part_rem_reg_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu0/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu0/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu0/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu0/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu0/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu0/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu0/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu0/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu0/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu0/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu0/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu0/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu0/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu0/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu0/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu0/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu0/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu0/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu0/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu0/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu0/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu0/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu0/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu0/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu0/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu0/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu0/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu0/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu0/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu0/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu0/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu0/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu0/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu0/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu0/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu0/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu0/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu0/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu0/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu0/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu0/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu0/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu0/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu0/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu0/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu0/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu0/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu0/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu0/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu0/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu0/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu0/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu0/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu0/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu0/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu0/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu0/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu0/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu0/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu0/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu0/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu0/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu0/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu0/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu0/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu0/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu0/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu0/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu0/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu0/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu0/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu0/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu0/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu0/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu0/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu0/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu0/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu0/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu0/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu0/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu0/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu0/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu0/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu0/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu0/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu0/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu0/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu0/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu0/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu0/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu0/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu0/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu0/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu0/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu0/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu0/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu0/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu0/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu0/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu0/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu0/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu0/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu0/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu0/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu0/u_sfu/U16243/Y (AOI22X1)                           0.03       4.37 r
+  cpu0/u_sfu/U16244/Y (OAI21X1)                           0.02       4.39 f
+  cpu0/u_sfu/U2439/Y (INVX1)                              0.00       4.39 r
+  cpu0/u_sfu/U2438/Y (NOR2X1)                             0.01       4.39 f
+  cpu0/u_sfu/u_div_64/part_rem_reg_reg[31]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu0/u_sfu/u_div_64/part_rem_reg_reg[31]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu0/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu0/u_sfu/u_div_64/part_rem_reg_reg[14]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu0/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu0/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu0/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu0/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu0/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu0/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu0/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu0/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu0/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu0/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu0/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu0/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu0/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu0/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu0/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu0/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu0/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu0/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu0/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu0/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu0/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu0/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu0/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu0/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu0/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu0/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu0/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu0/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu0/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu0/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu0/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu0/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu0/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu0/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu0/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu0/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu0/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu0/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu0/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu0/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu0/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu0/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu0/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu0/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu0/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu0/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu0/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu0/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu0/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu0/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu0/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu0/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu0/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu0/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu0/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu0/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu0/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu0/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu0/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu0/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu0/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu0/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu0/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu0/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu0/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu0/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu0/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu0/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu0/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu0/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu0/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu0/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu0/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu0/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu0/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu0/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu0/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu0/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu0/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu0/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu0/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu0/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu0/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu0/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu0/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu0/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu0/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu0/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu0/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu0/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu0/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu0/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu0/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu0/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu0/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu0/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu0/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu0/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu0/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu0/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu0/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu0/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu0/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu0/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu0/u_sfu/U16356/Y (AOI22X1)                           0.03       4.37 r
+  cpu0/u_sfu/U16357/Y (OAI21X1)                           0.02       4.39 f
+  cpu0/u_sfu/U2411/Y (INVX1)                              0.00       4.39 r
+  cpu0/u_sfu/U2410/Y (NOR2X1)                             0.01       4.39 f
+  cpu0/u_sfu/u_div_64/part_rem_reg_reg[14]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu0/u_sfu/u_div_64/part_rem_reg_reg[14]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu0/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu0/u_sfu/u_div_64/part_rem_reg_reg[30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu0/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu0/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu0/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu0/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu0/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu0/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu0/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu0/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu0/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu0/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu0/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu0/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu0/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu0/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu0/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu0/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu0/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu0/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu0/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu0/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu0/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu0/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu0/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu0/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu0/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu0/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu0/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu0/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu0/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu0/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu0/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu0/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu0/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu0/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu0/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu0/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu0/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu0/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu0/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu0/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu0/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu0/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu0/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu0/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu0/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu0/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu0/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu0/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu0/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu0/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu0/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu0/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu0/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu0/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu0/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu0/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu0/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu0/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu0/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu0/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu0/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu0/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu0/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu0/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu0/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu0/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu0/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu0/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu0/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu0/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu0/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu0/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu0/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu0/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu0/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu0/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu0/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu0/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu0/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu0/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu0/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu0/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu0/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu0/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu0/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu0/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu0/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu0/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu0/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu0/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu0/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu0/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu0/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu0/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu0/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu0/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu0/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu0/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu0/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu0/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu0/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu0/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu0/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu0/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu0/u_sfu/U16374/Y (AOI22X1)                           0.03       4.37 r
+  cpu0/u_sfu/U16375/Y (OAI21X1)                           0.02       4.39 f
+  cpu0/u_sfu/U2407/Y (INVX1)                              0.00       4.39 r
+  cpu0/u_sfu/U2406/Y (NOR2X1)                             0.01       4.39 f
+  cpu0/u_sfu/u_div_64/part_rem_reg_reg[30]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu0/u_sfu/u_div_64/part_rem_reg_reg[30]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu1/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu1/u_sfu/u_div_64/part_rem_reg_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu1/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu1/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu1/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu1/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu1/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu1/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu1/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu1/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu1/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu1/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu1/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu1/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu1/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu1/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu1/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu1/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu1/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu1/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu1/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu1/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu1/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu1/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu1/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu1/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu1/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu1/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu1/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu1/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu1/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu1/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu1/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu1/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu1/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu1/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu1/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu1/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu1/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu1/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu1/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu1/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu1/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu1/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu1/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu1/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu1/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu1/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu1/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu1/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu1/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu1/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu1/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu1/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu1/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu1/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu1/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu1/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu1/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu1/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu1/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu1/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu1/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu1/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu1/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu1/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu1/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu1/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu1/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu1/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu1/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu1/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu1/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu1/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu1/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu1/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu1/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu1/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu1/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu1/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu1/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu1/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu1/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu1/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu1/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu1/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu1/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu1/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu1/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu1/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu1/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu1/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu1/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu1/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu1/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu1/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu1/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu1/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu1/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu1/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu1/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu1/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu1/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu1/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu1/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu1/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu1/u_sfu/U16243/Y (AOI22X1)                           0.03       4.37 r
+  cpu1/u_sfu/U16244/Y (OAI21X1)                           0.02       4.39 f
+  cpu1/u_sfu/U2439/Y (INVX1)                              0.00       4.39 r
+  cpu1/u_sfu/U2438/Y (NOR2X1)                             0.01       4.39 f
+  cpu1/u_sfu/u_div_64/part_rem_reg_reg[31]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu1/u_sfu/u_div_64/part_rem_reg_reg[31]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu1/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu1/u_sfu/u_div_64/part_rem_reg_reg[14]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu1/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu1/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu1/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu1/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu1/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu1/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu1/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu1/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu1/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu1/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu1/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu1/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu1/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu1/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu1/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu1/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu1/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu1/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu1/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu1/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu1/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu1/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu1/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu1/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu1/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu1/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu1/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu1/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu1/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu1/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu1/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu1/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu1/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu1/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu1/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu1/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu1/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu1/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu1/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu1/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu1/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu1/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu1/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu1/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu1/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu1/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu1/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu1/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu1/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu1/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu1/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu1/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu1/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu1/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu1/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu1/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu1/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu1/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu1/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu1/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu1/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu1/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu1/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu1/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu1/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu1/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu1/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu1/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu1/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu1/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu1/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu1/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu1/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu1/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu1/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu1/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu1/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu1/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu1/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu1/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu1/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu1/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu1/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu1/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu1/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu1/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu1/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu1/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu1/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu1/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu1/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu1/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu1/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu1/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu1/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu1/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu1/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu1/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu1/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu1/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu1/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu1/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu1/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu1/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu1/u_sfu/U16356/Y (AOI22X1)                           0.03       4.37 r
+  cpu1/u_sfu/U16357/Y (OAI21X1)                           0.02       4.39 f
+  cpu1/u_sfu/U2411/Y (INVX1)                              0.00       4.39 r
+  cpu1/u_sfu/U2410/Y (NOR2X1)                             0.01       4.39 f
+  cpu1/u_sfu/u_div_64/part_rem_reg_reg[14]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu1/u_sfu/u_div_64/part_rem_reg_reg[14]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu1/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu1/u_sfu/u_div_64/part_rem_reg_reg[30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu1/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu1/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu1/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu1/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu1/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu1/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu1/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu1/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu1/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu1/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu1/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu1/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu1/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu1/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu1/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu1/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu1/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu1/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu1/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu1/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu1/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu1/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu1/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu1/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu1/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu1/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu1/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu1/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu1/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu1/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu1/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu1/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu1/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu1/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu1/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu1/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu1/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu1/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu1/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu1/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu1/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu1/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu1/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu1/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu1/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu1/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu1/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu1/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu1/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu1/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu1/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu1/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu1/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu1/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu1/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu1/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu1/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu1/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu1/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu1/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu1/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu1/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu1/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu1/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu1/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu1/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu1/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu1/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu1/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu1/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu1/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu1/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu1/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu1/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu1/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu1/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu1/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu1/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu1/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu1/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu1/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu1/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu1/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu1/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu1/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu1/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu1/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu1/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu1/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu1/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu1/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu1/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu1/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu1/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu1/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu1/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu1/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu1/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu1/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu1/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu1/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu1/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu1/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu1/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu1/u_sfu/U16374/Y (AOI22X1)                           0.03       4.37 r
+  cpu1/u_sfu/U16375/Y (OAI21X1)                           0.02       4.39 f
+  cpu1/u_sfu/U2407/Y (INVX1)                              0.00       4.39 r
+  cpu1/u_sfu/U2406/Y (NOR2X1)                             0.01       4.39 f
+  cpu1/u_sfu/u_div_64/part_rem_reg_reg[30]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu1/u_sfu/u_div_64/part_rem_reg_reg[30]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu2/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu2/u_sfu/u_div_64/part_rem_reg_reg[31]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu2/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu2/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu2/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu2/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu2/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu2/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu2/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu2/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu2/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu2/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu2/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu2/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu2/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu2/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu2/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu2/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu2/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu2/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu2/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu2/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu2/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu2/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu2/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu2/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu2/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu2/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu2/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu2/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu2/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu2/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu2/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu2/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu2/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu2/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu2/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu2/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu2/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu2/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu2/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu2/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu2/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu2/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu2/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu2/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu2/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu2/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu2/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu2/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu2/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu2/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu2/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu2/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu2/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu2/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu2/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu2/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu2/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu2/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu2/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu2/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu2/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu2/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu2/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu2/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu2/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu2/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu2/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu2/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu2/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu2/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu2/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu2/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu2/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu2/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu2/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu2/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu2/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu2/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu2/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu2/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu2/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu2/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu2/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu2/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu2/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu2/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu2/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu2/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu2/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu2/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu2/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu2/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu2/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu2/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu2/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu2/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu2/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu2/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu2/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu2/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu2/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu2/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu2/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu2/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu2/u_sfu/U16243/Y (AOI22X1)                           0.03       4.37 r
+  cpu2/u_sfu/U16244/Y (OAI21X1)                           0.02       4.39 f
+  cpu2/u_sfu/U2439/Y (INVX1)                              0.00       4.39 r
+  cpu2/u_sfu/U2438/Y (NOR2X1)                             0.01       4.39 f
+  cpu2/u_sfu/u_div_64/part_rem_reg_reg[31]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu2/u_sfu/u_div_64/part_rem_reg_reg[31]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu2/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu2/u_sfu/u_div_64/part_rem_reg_reg[14]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu2/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu2/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu2/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu2/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu2/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu2/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu2/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu2/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu2/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu2/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu2/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu2/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu2/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu2/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu2/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu2/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu2/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu2/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu2/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu2/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu2/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu2/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu2/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu2/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu2/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu2/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu2/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu2/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu2/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu2/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu2/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu2/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu2/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu2/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu2/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu2/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu2/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu2/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu2/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu2/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu2/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu2/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu2/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu2/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu2/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu2/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu2/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu2/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu2/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu2/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu2/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu2/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu2/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu2/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu2/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu2/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu2/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu2/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu2/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu2/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu2/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu2/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu2/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu2/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu2/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu2/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu2/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu2/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu2/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu2/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu2/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu2/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu2/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu2/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu2/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu2/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu2/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu2/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu2/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu2/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu2/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu2/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu2/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu2/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu2/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu2/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu2/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu2/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu2/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu2/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu2/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu2/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu2/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu2/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu2/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu2/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu2/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu2/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu2/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu2/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu2/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu2/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu2/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu2/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu2/u_sfu/U16356/Y (AOI22X1)                           0.03       4.37 r
+  cpu2/u_sfu/U16357/Y (OAI21X1)                           0.02       4.39 f
+  cpu2/u_sfu/U2411/Y (INVX1)                              0.00       4.39 r
+  cpu2/u_sfu/U2410/Y (NOR2X1)                             0.01       4.39 f
+  cpu2/u_sfu/u_div_64/part_rem_reg_reg[14]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu2/u_sfu/u_div_64/part_rem_reg_reg[14]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu2/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu2/u_sfu/u_div_64/part_rem_reg_reg[30]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu2/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu2/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu2/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu2/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu2/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu2/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu2/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu2/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu2/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu2/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu2/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu2/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu2/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu2/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu2/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu2/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu2/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu2/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu2/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu2/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu2/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu2/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu2/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu2/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu2/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu2/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu2/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu2/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu2/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu2/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu2/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu2/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu2/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu2/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu2/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu2/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu2/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu2/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu2/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu2/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu2/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu2/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu2/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu2/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu2/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu2/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu2/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu2/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu2/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu2/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu2/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu2/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu2/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu2/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu2/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu2/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu2/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu2/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu2/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu2/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu2/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu2/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu2/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu2/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu2/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu2/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu2/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu2/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu2/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu2/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu2/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu2/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu2/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu2/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu2/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu2/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu2/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu2/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu2/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu2/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu2/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu2/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu2/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu2/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu2/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu2/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu2/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu2/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu2/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu2/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu2/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu2/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu2/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu2/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu2/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu2/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu2/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu2/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu2/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu2/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu2/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu2/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu2/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu2/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu2/u_sfu/U16374/Y (AOI22X1)                           0.03       4.37 r
+  cpu2/u_sfu/U16375/Y (OAI21X1)                           0.02       4.39 f
+  cpu2/u_sfu/U2407/Y (INVX1)                              0.00       4.39 r
+  cpu2/u_sfu/U2406/Y (NOR2X1)                             0.01       4.39 f
+  cpu2/u_sfu/u_div_64/part_rem_reg_reg[30]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu2/u_sfu/u_div_64/part_rem_reg_reg[30]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: cpu3/u_sfu/u_div_64/start_reg_reg
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: cpu3/u_sfu/u_div_64/part_rem_reg_reg[14]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.50       0.50
+  cpu3/u_sfu/u_div_64/start_reg_reg/CLK (DFFPOSX1)        0.00 #     0.50 r
+  cpu3/u_sfu/u_div_64/start_reg_reg/Q (DFFPOSX1)          0.11       0.61 f
+  cpu3/u_sfu/U552/Y (INVX4)                               0.02       0.63 r
+  cpu3/u_sfu/U649/Y (INVX2)                               0.04       0.67 f
+  cpu3/u_sfu/U3780/Y (NOR2X1)                             0.04       0.71 r
+  cpu3/u_sfu/U3803/Y (NAND2X1)                            0.03       0.74 f
+  cpu3/u_sfu/U3805/Y (OAI21X1)                            0.06       0.80 r
+  cpu3/u_sfu/U3809/Y (AOI21X1)                            0.04       0.84 f
+  cpu3/u_sfu/U3817/Y (OAI21X1)                            0.04       0.88 r
+  cpu3/u_sfu/U3818/Y (AOI21X1)                            0.03       0.91 f
+  cpu3/u_sfu/U3850/Y (OAI21X1)                            0.05       0.96 r
+  cpu3/u_sfu/U3851/Y (INVX1)                              0.03       0.99 f
+  cpu3/u_sfu/U3852/Y (INVX1)                              0.02       1.01 r
+  cpu3/u_sfu/U27/Y (INVX1)                                0.04       1.05 f
+  cpu3/u_sfu/U4438/Y (OAI21X1)                            0.06       1.10 r
+  cpu3/u_sfu/U4441/Y (XNOR2X1)                            0.04       1.14 r
+  cpu3/u_sfu/U4442/Y (NAND2X1)                            0.02       1.16 f
+  cpu3/u_sfu/U4443/Y (NAND2X1)                            0.03       1.19 r
+  cpu3/u_sfu/U4741/Y (NAND2X1)                            0.03       1.22 f
+  cpu3/u_sfu/U4743/Y (OAI21X1)                            0.05       1.27 r
+  cpu3/u_sfu/U4744/Y (AOI21X1)                            0.03       1.30 f
+  cpu3/u_sfu/U4752/Y (OAI21X1)                            0.06       1.36 r
+  cpu3/u_sfu/U4768/Y (AOI21X1)                            0.04       1.40 f
+  cpu3/u_sfu/U4800/Y (OAI21X1)                            0.04       1.44 r
+  cpu3/u_sfu/U4801/Y (AOI21X1)                            0.02       1.47 f
+  cpu3/u_sfu/U4802/Y (NAND2X1)                            0.02       1.49 r
+  cpu3/u_sfu/U4803/Y (BUFX4)                              0.03       1.52 r
+  cpu3/u_sfu/U4804/Y (INVX8)                              0.03       1.55 f
+  cpu3/u_sfu/U5278/Y (INVX8)                              0.03       1.58 r
+  cpu3/u_sfu/U5440/Y (MUX2X1)                             0.06       1.64 r
+  cpu3/u_sfu/U5544/Y (NAND2X1)                            0.03       1.67 f
+  cpu3/u_sfu/U5546/Y (OAI21X1)                            0.06       1.73 r
+  cpu3/u_sfu/U5550/Y (AOI21X1)                            0.04       1.77 f
+  cpu3/u_sfu/U5558/Y (OAI21X1)                            0.04       1.81 r
+  cpu3/u_sfu/U5559/Y (AOI21X1)                            0.03       1.84 f
+  cpu3/u_sfu/U5591/Y (OAI21X1)                            0.05       1.89 r
+  cpu3/u_sfu/U5666/Y (INVX1)                              0.03       1.91 f
+  cpu3/u_sfu/U42/Y (INVX1)                                0.03       1.94 r
+  cpu3/u_sfu/U5667/Y (INVX4)                              0.04       1.98 f
+  cpu3/u_sfu/U6059/Y (OAI21X1)                            0.05       2.03 r
+  cpu3/u_sfu/U6062/Y (XNOR2X1)                            0.03       2.07 f
+  cpu3/u_sfu/U6064/Y (NOR2X1)                             0.03       2.10 r
+  cpu3/u_sfu/U6065/Y (AOI21X1)                            0.02       2.12 f
+  cpu3/u_sfu/U6066/Y (NOR2X1)                             0.05       2.17 r
+  cpu3/u_sfu/U6067/Y (NOR2X1)                             0.03       2.20 f
+  cpu3/u_sfu/U6093/Y (NAND2X1)                            0.05       2.24 r
+  cpu3/u_sfu/U6147/Y (NOR2X1)                             0.04       2.28 f
+  cpu3/u_sfu/U6235/Y (NAND2X1)                            0.04       2.32 r
+  cpu3/u_sfu/U6446/Y (NOR2X1)                             0.03       2.35 f
+  cpu3/u_sfu/U6510/Y (AOI21X1)                            0.03       2.37 r
+  cpu3/u_sfu/U6511/Y (NAND2X1)                            0.02       2.40 f
+  cpu3/u_sfu/U6537/Y (INVX2)                              0.04       2.43 r
+  cpu3/u_sfu/U63/Y (INVX8)                                0.03       2.46 f
+  cpu3/u_sfu/U6538/Y (INVX2)                              0.07       2.53 r
+  cpu3/u_sfu/U6944/Y (NOR2X1)                             0.03       2.56 f
+  cpu3/u_sfu/U6945/Y (AOI21X1)                            0.03       2.59 r
+  cpu3/u_sfu/U6946/Y (NOR2X1)                             0.03       2.62 f
+  cpu3/u_sfu/U6947/Y (NOR2X1)                             0.05       2.67 r
+  cpu3/u_sfu/U6948/Y (NAND2X1)                            0.03       2.70 f
+  cpu3/u_sfu/U6949/Y (NOR2X1)                             0.05       2.75 r
+  cpu3/u_sfu/U6950/Y (NAND2X1)                            0.03       2.78 f
+  cpu3/u_sfu/U7360/Y (OAI21X1)                            0.05       2.82 r
+  cpu3/u_sfu/U7361/Y (AOI21X1)                            0.02       2.85 f
+  cpu3/u_sfu/U7362/Y (NAND2X1)                            0.02       2.86 r
+  cpu3/u_sfu/U7363/Y (BUFX4)                              0.03       2.89 r
+  cpu3/u_sfu/U7424/Y (INVX4)                              0.03       2.93 f
+  cpu3/u_sfu/U30/Y (INVX4)                                0.05       2.97 r
+  cpu3/u_sfu/U7517/Y (MUX2X1)                             0.04       3.01 f
+  cpu3/u_sfu/U7518/Y (INVX1)                              0.02       3.03 r
+  cpu3/u_sfu/U7713/Y (NAND2X1)                            0.02       3.05 f
+  cpu3/u_sfu/U7715/Y (OAI21X1)                            0.06       3.11 r
+  cpu3/u_sfu/U7719/Y (AOI21X1)                            0.04       3.15 f
+  cpu3/u_sfu/U7727/Y (OAI21X1)                            0.06       3.20 r
+  cpu3/u_sfu/U7743/Y (AOI21X1)                            0.04       3.24 f
+  cpu3/u_sfu/U7744/Y (OAI21X1)                            0.03       3.27 r
+  cpu3/u_sfu/U8227/Y (INVX1)                              0.03       3.30 f
+  cpu3/u_sfu/U281/Y (INVX4)                               0.02       3.32 r
+  cpu3/u_sfu/U282/Y (INVX4)                               0.04       3.36 f
+  cpu3/u_sfu/U8648/Y (OAI21X1)                            0.05       3.41 r
+  cpu3/u_sfu/U8650/Y (XNOR2X1)                            0.04       3.45 r
+  cpu3/u_sfu/U8651/Y (NOR2X1)                             0.02       3.47 f
+  cpu3/u_sfu/U8652/Y (AOI21X1)                            0.03       3.50 r
+  cpu3/u_sfu/U8653/Y (NOR2X1)                             0.03       3.54 f
+  cpu3/u_sfu/U8654/Y (NOR2X1)                             0.05       3.58 r
+  cpu3/u_sfu/U8655/Y (NAND2X1)                            0.03       3.61 f
+  cpu3/u_sfu/U8705/Y (NOR2X1)                             0.04       3.65 r
+  cpu3/u_sfu/U8793/Y (NAND2X1)                            0.03       3.67 f
+  cpu3/u_sfu/U9074/Y (INVX1)                              0.10       3.78 r
+  cpu3/u_sfu/U9678/Y (NAND2X1)                            0.04       3.82 f
+  cpu3/u_sfu/U9683/Y (OAI21X1)                            0.05       3.87 r
+  cpu3/u_sfu/U9686/Y (XNOR2X1)                            0.03       3.90 f
+  cpu3/u_sfu/U9687/Y (MUX2X1)                             0.04       3.94 r
+  cpu3/u_sfu/U9688/Y (INVX1)                              0.03       3.97 f
+  cpu3/u_sfu/U9689/Y (NOR2X1)                             0.05       4.02 r
+  cpu3/u_sfu/U9699/Y (NOR2X1)                             0.03       4.06 f
+  cpu3/u_sfu/U9700/Y (NAND2X1)                            0.03       4.09 r
+  cpu3/u_sfu/U9756/Y (NOR2X1)                             0.04       4.13 f
+  cpu3/u_sfu/U9844/Y (NAND2X1)                            0.04       4.16 r
+  cpu3/u_sfu/U9845/Y (NOR2X1)                             0.02       4.19 f
+  cpu3/u_sfu/U9909/Y (AOI21X1)                            0.03       4.21 r
+  cpu3/u_sfu/U9910/Y (NAND2X1)                            0.02       4.24 f
+  cpu3/u_sfu/U9925/Y (AND2X1)                             0.04       4.27 f
+  cpu3/u_sfu/U9926/Y (INVX1)                              0.02       4.30 r
+  cpu3/u_sfu/U3/Y (INVX2)                                 0.04       4.34 f
+  cpu3/u_sfu/U16356/Y (AOI22X1)                           0.03       4.37 r
+  cpu3/u_sfu/U16357/Y (OAI21X1)                           0.02       4.39 f
+  cpu3/u_sfu/U2411/Y (INVX1)                              0.00       4.39 r
+  cpu3/u_sfu/U2410/Y (NOR2X1)                             0.01       4.39 f
+  cpu3/u_sfu/u_div_64/part_rem_reg_reg[14]/D (DFFPOSX1)
+                                                          0.00       4.39 f
+  data arrival time                                                  4.39
+
+  clock clk (rise edge)                                   4.00       4.00
+  clock network delay (ideal)                             0.50       4.50
+  cpu3/u_sfu/u_div_64/part_rem_reg_reg[14]/CLK (DFFPOSX1)
+                                                          0.00       4.50 r
+  library setup time                                     -0.05       4.45
+  data required time                                                 4.45
+  --------------------------------------------------------------------------
+  data required time                                                 4.45
+  data arrival time                                                 -4.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+1

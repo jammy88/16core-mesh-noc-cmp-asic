@@ -1,0 +1,8 @@
+clock_period_ns      4
+worst_slack_ns       0.0503201
+achieved_period_ns   4.0
+total_cell_area_um2  2486164.108979
+area_delay_product   9944656.43592
+strategy             bottomup
+compile_command      compile
+runtime_s            584

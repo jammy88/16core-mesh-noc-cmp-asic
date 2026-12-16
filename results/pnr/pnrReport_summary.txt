@@ -1,0 +1,51 @@
+Place and route summary - Cardinal CMP (16 nodes, 4x4 mesh), EE577B Project Phase 4
+
+1. Run
+Command: make pnr PNR_PERIOD=16 PNR_WRITE_SDF=1 (Innovus 25.1), netlist netlist/cardinal_cmp.syn.v (synthesized at 4 ns).
+Place-and-route clock period: 16 ns. Utilization: 0.60 (PNR_UTIL default). After placement: design-rule fixing only
+(PNR_OPT_PRECTS = drv, default). The constraints (pnr/cardinal_cmp_pnr.sdc) are those of synthesis with a 16 ns clock:
+clock latency 0.5 ns, input/output delays 1 ns, max_transition 0.5 ns, max_fanout 16, no timing exceptions.
+
+2. Result
+  Analysis                             WNS (ns)   TNS (ns)   Violating paths (of 92896)
+  Pre-CTS setup                         +3.305     0.000      0
+  Post-CTS setup                        +1.637     0.000      0
+  Post-CTS hold (after hold fixing)     +0.050     0.000      0
+  Post-route setup (final design)       +1.716     0.000      0
+Clock tree: 91088 sinks, 17310 clock buffers, insertion delay 0.788 to 0.873 ns (average 0.838 ns), skew 0.084 ns.
+Area: standard cells 2188000.495 um^2 (synthesis 2486164.108979 um^2), core 3690947.824 um^2, chip 3847340.966 um^2,
+effective utilization 0.5928, core density 59.280%, total wire length 13960649.7174 um.
+Power (report_power, vectorless, activity 0.2): total 389.896 mW (internal 213.181, switching 166.104, leakage 10.611 mW).
+verify_drc: No DRC violations were found.
+verifyConnectivity: no opens, shorts or unconnected pins.
+
+3. Why the place-and-route clock period differs from synthesis
+Synthesis sees no wires (the library has no wire load model), so its 4 ns covers cell delays only. Place and route adds
+real wire delays, the real clock tree and the extracted RC after routing; the critical path, the 64-bit divider of the
+special function unit, grows to 14.435 ns post-route. A 14 ns clock failed setup after routing; 16 ns meets all timing
+checks with +1.716 ns post-route slack. The synthesis result (4 ns) is not affected.
+
+4. What was changed
+- PNR_PERIOD = 16.
+- scripts/cardinal_cmp_pnr.tcl: ecoRoute -fix_drc added after routeDesign. It repairs the few spacing violations left by
+  routeDesign (3 in this run), so the final DRC is clean.
+- PNR_WRITE_SDF = 1 writes the layout SDF (pnr/cardinal_cmp_pnr.sdf); it does not change the design.
+- The testbench was not changed.
+
+5. Anomalies and notes
+- Floating IO: summaryReport.rpt lists 256 floating output pins, nodeN_addr_out[0:15] of the 16 nodes. These bits are
+  constant zero in the RTL (addr_out = {16'd0, imm}). The library has no tie cell, so they have no driver cell; LEC and
+  the post-synthesis simulation confirm the function.
+- verifyConnectivity reports one informational note (IMPVFC-94): a dangling wire on net gnd at (1943.320, 630.230) on
+  metal1. It is not an open, a short or an unconnected pin.
+- Clock tree: CCOpt reports its internal insertion delay target (0.500 ns) and skew target (0.036 ns) as not met, and
+  356 clock pins above its 0.060 ns slew target. These are tool targets only; max_transition has 0 violations and all
+  timing checks pass.
+- max_cap: the DRV tables list max_cap violations with a limit of 0 (library artifact, see handout and README);
+  max_tran, max_fanout and max_length are 0.
+- Expected messages: **ERROR (IMPOPT-801) "Genus executable not found" and "clock_opt_design not available ... using
+  ccopt_design", both described in the handout and README.
+
+6. Incomplete parts
+- Post-route hold is not reported (PNR_POSTROUTE_HOLD = 0, default); hold is checked and fixed after CTS.
+- The optional back-annotated layout simulation (make test_pnr) was not run.

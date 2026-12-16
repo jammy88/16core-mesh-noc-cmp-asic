@@ -1,0 +1,57 @@
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : cardinal_cmp
+Version: Y-2026.03
+Date   : Sun Nov 22 18:34:37 2026
+****************************************
+
+
+Library(s) Used:
+
+    gscl45nm (File: /tools/PDK/NCSU45PDK/FreePDK45/osu_soc/lib/files/gscl45nm.db)
+
+
+Operating Conditions: typical   Library: gscl45nm
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 1.1  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1nW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 324.2597 mW   (96%)
+  Net Switching Power  =  13.6108 mW    (4%)
+                         ---------
+Total Dynamic Power    = 337.8705 mW  (100%)
+
+Cell Leakage Power     =   9.4316 mW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network    319.9397            0.0000            0.0000          319.9397  (  92.20%)  i
+register           1.5555            0.4924        5.0078e+06            7.0598  (   2.03%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      2.4853           13.1145        4.4239e+06           20.0244  (   5.77%)
+--------------------------------------------------------------------------------------------------
+Total            323.9805 mW        13.6069 mW     9.4316e+06 nW       347.0239 mW
+1

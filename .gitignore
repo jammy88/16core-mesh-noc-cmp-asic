@@ -1,0 +1,10 @@
+.DS_Store
+*.vcd
+*.shm/
+*.sdf
+*.sdf.X
+work_*/
+INCA_libs/
+*.log
+*.key
+*.fsdb

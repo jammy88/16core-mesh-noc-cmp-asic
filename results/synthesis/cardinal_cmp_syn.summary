@@ -1,0 +1,4 @@
+clock_period_ns  4.000000
+worst_slack_ns   0.050318
+startpoint       cpu0/u_sfu/u_div_64_start_reg_reg/CLK
+endpoint         cpu0/u_sfu/u_div_64_part_rem_reg_reg_14_/D
