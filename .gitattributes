@@ -1,0 +1,3 @@
+# GitHub language statistics: show the Verilog RTL, not the test programs
+*.v linguist-language=Verilog
+*.asm linguist-detectable=false
